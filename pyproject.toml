@@ -1,0 +1,14 @@
+[project]
+name = "spotifyclone"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "faker>=40.28.1",
+    "fastapi>=0.139.0",
+    "logging>=0.4.9.6",
+    "rich>=15.0.0",
+    "sqlalchemy>=2.0.51",
+    "uvicorn>=0.50.0",
+]
